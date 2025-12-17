@@ -11,3 +11,12 @@ Abbiamo visto qualcosa di particolare che possiamo usare?
 Consigli del giorno:
 scriviamo sempre prima dei commenti in italiano per capire cosa vogliamo fare
 proviamo ad immaginare le operazioni che vogliamo far svolgere al nostro programma così come lo faremmo "a mano"
+
+## Raccolta dati
+
+- stampo i numeri da 1 a 100
+- per i multipli di 3 stampo "fizz"
+- per i multipli di 5 stampo "buzz"
+- per i multipli sia di 3 che di 5 stampo "Fizzbuzz"
+
+## Elaborazione
